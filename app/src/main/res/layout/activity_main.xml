@@ -128,8 +128,8 @@
                 android:text="Registrarse"
                 android:textColor="@color/white"
                 android:textSize="24sp"
-                android:textStyle="bold"
-                tools:ignore="HardcodedText,TouchTargetSizeCheck" />
+                android:textStyle="bold"/>
+
 
 
         </LinearLayout>
